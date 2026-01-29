@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-link:hover{
+    background-color: rgba(91, 176, 251, 0.816);
+    border-radius: 20px;
+}
+.customer{
+   background: linear-gradient(135deg, rgba(91, 176, 251, 0.816), #495cf1,  #97defd, rgba(91, 176, 251, 0.816));
+}
+.list li {
+    list-style: none;
+}
+.list li a{
+    text-decoration: none;
+}
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+.team-card {
+   background: linear-gradient(135deg, rgba(91, 176, 251, 0.816), #9af2ff,  #97defd, rgba(91, 176, 251, 0.816));
+  width: 250px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.team-card:hover {
+  transform: translateY(-8px);
+}
+.team-card img {
+  width: 200px;
+  height: 200px;
+  border-radius: 10%;
+  margin-bottom: 10px;
+}
+.team-card h3 {
+  margin: 10px 0 5px;
+}
+.p{
+    font-size: 1.2rem;
+}
+.lists{
+    background-color: rgb(87, 172, 252);
+    padding: 30px;
+    border-radius: 20px;
+    width: 50%;
+    margin: 40px;
+    margin-left: 290px;
+    font-size: 1.3rem;
+}
+.lists:hover{
+    color: rgb(255, 255, 255);
+}
